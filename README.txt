@@ -1,1 +1,2 @@
-La HamburgueZona static website v10. Premium logo hero, no logo square. Upload index.html and assets/ to GitHub, Vercel deploys automatically.
+La HamburgueZona v39
+Publica index.html, assets, menu y crunch juntos en la raíz. /menu/ abre la carta y /crunch/ conserva la campaña del gimnasio. El anuncio del bar se oculta después del 8 de enero de 2027 en California. Los enlaces de comida abren los catálogos generales de SkyTab y DoorDash. Comprueba allí productos y restricciones de alcohol antes de publicar.
